@@ -34,6 +34,17 @@ You can find the senolytic dataset from the Gil lab in ```data/gil_dataset.csv``
 If you use the Gil dataset, please cite:
 
 ```bibtex
+@article{dougha2026large,
+  title={Large-Scale Machine Learning to Screen for Small-Molecule Senolytics},
+  author={Dougha, Alexis and Gil, Jesus and Ballester, Pedro J},
+  journal={Advanced Intelligent Discovery},
+  pages={e202600013},
+  year={2026},
+  publisher={Wiley Online Library}
+}
+```
+
+```bibtex
 @article{guerrero2019cardiac,
   title={Cardiac glycosides are broad-spectrum senolytics},
   author={Guerrero, Ana and Herranz, Nicol{\'a}s and Sun, Bin and Wagner, Verena and Gallage, Suchira and Guiho, Romain and Wolter, Katharina and Pombo, Joaquim and Irvine, Elaine E and Innes, Andrew J and others},
